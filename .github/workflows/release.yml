@@ -65,7 +65,7 @@ jobs:
       # malicious tag-move on a third-party action cannot substitute
       # arbitrary code into the release pipeline. Dependabot's
       # github-actions group will open PRs to advance these.
-      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6
+      - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v6
 
       - name: Set up Python 3.11
         uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405 # v6
@@ -144,7 +144,7 @@ jobs:
           packages-dir: dist/
 
       - name: Create GitHub release with artefacts
-        uses: softprops/action-gh-release@b4309332981a82ec1c5618f44dd2e27cc8bfbfda # v3
+        uses: softprops/action-gh-release@718ea10b132b3b2eba29c1007bb80653f286566b # v3
         with:
           files: dist/*
           generate_release_notes: true
